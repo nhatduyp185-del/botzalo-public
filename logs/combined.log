@@ -1,0 +1,605 @@
+2026-06-29T16:55:03: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-29T16:55:04: [34mINFO[0m Logged in as 623184106321735855
+2026-06-29T16:55:04: ✅ LOGIN OK
+2026-06-29T16:55:04: 📦 Đã load lệnh: ai
+2026-06-29T16:55:04: 📦 Đã load lệnh: group
+2026-06-29T16:55:04: 📦 Đã load lệnh: info
+2026-06-29T16:55:04: 📦 Đã load lệnh: manager
+2026-06-29T16:55:04: 📦 Đã load lệnh: owner
+2026-06-29T16:55:04: 📦 Đã load lệnh: ping
+2026-06-29T16:55:04: 📦 Đã load lệnh: reload
+2026-06-29T16:55:04: 📦 Đã load lệnh: stats
+2026-06-29T16:55:04: 📦 Đã load lệnh: uptime
+2026-06-29T16:55:04: 📦 Đã load lệnh: spam
+2026-06-29T16:55:04: 📦 Đã load lệnh: live
+2026-06-29T16:55:04: 📦 Đã load lệnh: groupid
+2026-06-29T16:55:04: 📦 Đã load lệnh: groupinfo
+2026-06-29T16:55:04: 📦 Đã load lệnh: id
+2026-06-29T16:55:04: 📦 Đã load lệnh: join
+2026-06-29T16:55:04: 📦 Đã load lệnh: lock
+2026-06-29T16:55:04: 📦 Đã load lệnh: msg
+2026-06-29T16:55:04: 📦 Đã load lệnh: prefix
+2026-06-29T16:55:04: 📦 Đã load lệnh: unlock
+2026-06-29T16:55:04: 📦 Đã load lệnh: warn
+2026-06-29T16:55:04: 📦 Đã load lệnh: ai
+2026-06-29T16:55:04: 📦 Đã load lệnh: base64
+2026-06-29T16:55:04: 📦 Đã load lệnh: calc
+2026-06-29T16:55:04: 📦 Đã load lệnh: hash
+2026-06-29T16:55:04: 📦 Đã load lệnh: qr
+2026-06-29T16:55:04: 📦 Đã load lệnh: scan
+2026-06-29T16:55:04: 📦 Đã load lệnh: shorturl
+2026-06-29T16:55:04: 📦 Đã load lệnh: time
+2026-06-29T16:55:04: 📦 Đã load lệnh: translate
+2026-06-29T16:55:04: 📦 Đã load lệnh: weather
+2026-06-29T16:55:04: 
+2026-06-29T16:55:04: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-29T16:55:04:    Gõ "exit" để dừng bot.
+2026-06-29T16:55:04: 
+2026-06-29T21:50:10: [31mERROR[0m
+2026-06-29T21:50:10: [31mERROR[0m Another connection is opened, closing this one
+2026-06-29T21:50:10: [31mERROR[0m
+2026-06-29T22:22:10: ◇ injected env (8) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+2026-06-29T22:22:10: [34mINFO[0m Logged in as 623184106321735855
+2026-06-29T22:22:10: ✅ LOGIN OK
+2026-06-29T22:22:10: 📦 Đã load lệnh: ai
+2026-06-29T22:22:10: 📦 Đã load lệnh: group
+2026-06-29T22:22:10: 📦 Đã load lệnh: info
+2026-06-29T22:22:10: 📦 Đã load lệnh: manager
+2026-06-29T22:22:10: 📦 Đã load lệnh: managerlog
+2026-06-29T22:22:10: 📦 Đã load lệnh: owner
+2026-06-29T22:22:10: 📦 Đã load lệnh: ping
+2026-06-29T22:22:10: 📦 Đã load lệnh: reload
+2026-06-29T22:22:10: 📦 Đã load lệnh: stats
+2026-06-29T22:22:10: 📦 Đã load lệnh: uptime
+2026-06-29T22:22:10: 📦 Đã load lệnh: spam
+2026-06-29T22:22:10: 📦 Đã load lệnh: live
+2026-06-29T22:22:10: 📦 Đã load lệnh: groupid
+2026-06-29T22:22:10: 📦 Đã load lệnh: groupinfo
+2026-06-29T22:22:10: 📦 Đã load lệnh: id
+2026-06-29T22:22:10: 📦 Đã load lệnh: join
+2026-06-29T22:22:10: 📦 Đã load lệnh: lock
+2026-06-29T22:22:10: 📦 Đã load lệnh: msg
+2026-06-29T22:22:10: 📦 Đã load lệnh: prefix
+2026-06-29T22:22:10: 📦 Đã load lệnh: unlock
+2026-06-29T22:22:10: 📦 Đã load lệnh: warn
+2026-06-29T22:22:10: 📦 Đã load lệnh: ai
+2026-06-29T22:22:10: 📦 Đã load lệnh: base64
+2026-06-29T22:22:10: 📦 Đã load lệnh: calc
+2026-06-29T22:22:10: 📦 Đã load lệnh: hash
+2026-06-29T22:22:10: 📦 Đã load lệnh: qr
+2026-06-29T22:22:10: 📦 Đã load lệnh: scan
+2026-06-29T22:22:10: 📦 Đã load lệnh: shorturl
+2026-06-29T22:22:10: 📦 Đã load lệnh: time
+2026-06-29T22:22:10: 📦 Đã load lệnh: translate
+2026-06-29T22:22:10: 📦 Đã load lệnh: weather
+2026-06-29T22:22:10: 
+2026-06-29T22:22:10: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-29T22:22:10:    Gõ "exit" để dừng bot.
+2026-06-29T22:22:10: 
+2026-06-29T22:45:09: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T00:00:23: { message: 'Rate Limit Exceeded' }
+2026-06-30T00:00:23: { message: 'Rate Limit Exceeded' }
+2026-06-30T00:00:24: { message: 'Rate Limit Exceeded' }
+2026-06-30T07:57:49: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-30T07:57:50: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T07:57:50: ✅ LOGIN OK
+2026-06-30T07:57:50: 📦 Đã load lệnh: ai
+2026-06-30T07:57:50: 📦 Đã load lệnh: group
+2026-06-30T07:57:50: 📦 Đã load lệnh: info
+2026-06-30T07:57:50: 📦 Đã load lệnh: manager
+2026-06-30T07:57:50: 📦 Đã load lệnh: managerlog
+2026-06-30T07:57:50: 📦 Đã load lệnh: owner
+2026-06-30T07:57:50: 📦 Đã load lệnh: ping
+2026-06-30T07:57:50: 📦 Đã load lệnh: reload
+2026-06-30T07:57:50: 📦 Đã load lệnh: stats
+2026-06-30T07:57:50: 📦 Đã load lệnh: uptime
+2026-06-30T07:57:50: 📦 Đã load lệnh: spam
+2026-06-30T07:57:50: 📦 Đã load lệnh: live
+2026-06-30T07:57:50: 📦 Đã load lệnh: groupid
+2026-06-30T07:57:50: 📦 Đã load lệnh: groupinfo
+2026-06-30T07:57:50: 📦 Đã load lệnh: id
+2026-06-30T07:57:50: 📦 Đã load lệnh: join
+2026-06-30T07:57:50: 📦 Đã load lệnh: lock
+2026-06-30T07:57:50: 📦 Đã load lệnh: msg
+2026-06-30T07:57:50: 📦 Đã load lệnh: prefix
+2026-06-30T07:57:50: 📦 Đã load lệnh: unlock
+2026-06-30T07:57:50: 📦 Đã load lệnh: warn
+2026-06-30T07:57:50: 📦 Đã load lệnh: ai
+2026-06-30T07:57:50: 📦 Đã load lệnh: base64
+2026-06-30T07:57:50: 📦 Đã load lệnh: calc
+2026-06-30T07:57:50: 📦 Đã load lệnh: hash
+2026-06-30T07:57:50: 📦 Đã load lệnh: qr
+2026-06-30T07:57:50: 📦 Đã load lệnh: scan
+2026-06-30T07:57:50: 📦 Đã load lệnh: shorturl
+2026-06-30T07:57:50: 📦 Đã load lệnh: time
+2026-06-30T07:57:50: 📦 Đã load lệnh: translate
+2026-06-30T07:57:50: 📦 Đã load lệnh: weather
+2026-06-30T07:57:50: 
+2026-06-30T07:57:50: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T07:57:50:    Gõ "exit" để dừng bot.
+2026-06-30T07:57:50: 
+2026-06-30T08:36:25: ❌ Lỗi khi reload lệnh: Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\botzalo\zalo_bot_framework\utils\aiSettings.js' imported from D:\botzalo\zalo_bot_framework\command\admin\ai_config.js
+2026-06-30T08:36:25:     at finalizeResolution (node:internal/modules/esm/resolve:283:11)
+2026-06-30T08:36:25:     at moduleResolve (node:internal/modules/esm/resolve:952:10)
+2026-06-30T08:36:25:     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-06-30T08:36:25:     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-06-30T08:36:25:     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-06-30T08:36:25:     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-06-30T08:36:25:     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-06-30T08:36:25:     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-06-30T08:36:25:   code: 'ERR_MODULE_NOT_FOUND',
+2026-06-30T08:36:25:   url: 'file:///D:/botzalo/zalo_bot_framework/utils/aiSettings.js'
+2026-06-30T08:36:25: }
+2026-06-30T08:38:41: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-30T08:38:41: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T08:38:41: ✅ LOGIN OK
+2026-06-30T08:38:41: 📦 Đã load lệnh: group
+2026-06-30T08:38:41: 📦 Đã load lệnh: info
+2026-06-30T08:38:41: 📦 Đã load lệnh: manager
+2026-06-30T08:38:41: 📦 Đã load lệnh: managerlog
+2026-06-30T08:38:41: 📦 Đã load lệnh: owner
+2026-06-30T08:38:41: 📦 Đã load lệnh: ping
+2026-06-30T08:38:41: 📦 Đã load lệnh: reload
+2026-06-30T08:38:41: 📦 Đã load lệnh: stats
+2026-06-30T08:38:41: 📦 Đã load lệnh: uptime
+2026-06-30T08:38:41: 📦 Đã load lệnh: spam
+2026-06-30T08:38:42: 📦 Đã load lệnh: live
+2026-06-30T08:38:42: 📦 Đã load lệnh: groupid
+2026-06-30T08:38:42: 📦 Đã load lệnh: groupinfo
+2026-06-30T08:38:42: 📦 Đã load lệnh: id
+2026-06-30T08:38:42: 📦 Đã load lệnh: join
+2026-06-30T08:38:42: 📦 Đã load lệnh: lock
+2026-06-30T08:38:42: 📦 Đã load lệnh: msg
+2026-06-30T08:38:42: 📦 Đã load lệnh: prefix
+2026-06-30T08:38:42: 📦 Đã load lệnh: schedule
+2026-06-30T08:38:42: 📦 Đã load lệnh: unlock
+2026-06-30T08:38:42: 📦 Đã load lệnh: warn
+2026-06-30T08:38:42: 📦 Đã load lệnh: base64
+2026-06-30T08:38:42: 📦 Đã load lệnh: calc
+2026-06-30T08:38:42: 📦 Đã load lệnh: hash
+2026-06-30T08:38:42: 📦 Đã load lệnh: qr
+2026-06-30T08:38:42: 📦 Đã load lệnh: scan
+2026-06-30T08:38:42: 📦 Đã load lệnh: shorturl
+2026-06-30T08:38:42: 📦 Đã load lệnh: time
+2026-06-30T08:38:42: 📦 Đã load lệnh: translate
+2026-06-30T08:38:42: 📦 Đã load lệnh: weather
+2026-06-30T08:38:42: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T08:38:42: 
+2026-06-30T08:38:42: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T08:38:42:    Gõ "exit" để dừng bot.
+2026-06-30T08:38:42: 
+2026-06-30T08:41:08: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T08:48:00: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T08:55:09: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T09:12:47: ◇ injected env (8) from .env // tip: ⌘ override existing { override: true }
+2026-06-30T09:12:48: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T09:12:48: ✅ LOGIN OK
+2026-06-30T09:12:48: 📦 Đã load lệnh: group
+2026-06-30T09:12:48: 📦 Đã load lệnh: info
+2026-06-30T09:12:48: 📦 Đã load lệnh: manager
+2026-06-30T09:12:48: 📦 Đã load lệnh: managerlog
+2026-06-30T09:12:48: 📦 Đã load lệnh: owner
+2026-06-30T09:12:48: 📦 Đã load lệnh: ping
+2026-06-30T09:12:48: 📦 Đã load lệnh: reload
+2026-06-30T09:12:48: 📦 Đã load lệnh: stats
+2026-06-30T09:12:48: 📦 Đã load lệnh: uptime
+2026-06-30T09:12:48: 📦 Đã load lệnh: spam
+2026-06-30T09:12:48: 📦 Đã load lệnh: live
+2026-06-30T09:12:48: 📦 Đã load lệnh: del
+2026-06-30T09:12:48: 📦 Đã load lệnh: groupid
+2026-06-30T09:12:48: 📦 Đã load lệnh: groupinfo
+2026-06-30T09:12:48: 📦 Đã load lệnh: id
+2026-06-30T09:12:48: 📦 Đã load lệnh: join
+2026-06-30T09:12:48: 📦 Đã load lệnh: lock
+2026-06-30T09:12:48: 📦 Đã load lệnh: msg
+2026-06-30T09:12:48: 📦 Đã load lệnh: prefix
+2026-06-30T09:12:48: 📦 Đã load lệnh: schedule
+2026-06-30T09:12:48: 📦 Đã load lệnh: unlock
+2026-06-30T09:12:48: 📦 Đã load lệnh: warn
+2026-06-30T09:12:48: 📦 Đã load lệnh: base64
+2026-06-30T09:12:48: 📦 Đã load lệnh: calc
+2026-06-30T09:12:48: 📦 Đã load lệnh: hash
+2026-06-30T09:12:48: 📦 Đã load lệnh: qr
+2026-06-30T09:12:48: 📦 Đã load lệnh: scan
+2026-06-30T09:12:48: 📦 Đã load lệnh: shorturl
+2026-06-30T09:12:48: 📦 Đã load lệnh: time
+2026-06-30T09:12:48: 📦 Đã load lệnh: translate
+2026-06-30T09:12:48: 📦 Đã load lệnh: weather
+2026-06-30T09:12:48: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T09:12:48: 
+2026-06-30T09:12:48: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T09:12:48:    Gõ "exit" để dừng bot.
+2026-06-30T09:12:48: 
+2026-06-30T09:34:24: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T10:36:24: ◇ injected env (8) from .env // tip: ⌘ override existing { override: true }
+2026-06-30T10:36:24: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T10:36:24: ✅ LOGIN OK
+2026-06-30T10:36:24: 📦 Đã load lệnh: group
+2026-06-30T10:36:24: 📦 Đã load lệnh: info
+2026-06-30T10:36:24: 📦 Đã load lệnh: license
+2026-06-30T10:36:24: 📦 Đã load lệnh: manager
+2026-06-30T10:36:24: 📦 Đã load lệnh: managerlog
+2026-06-30T10:36:24: 📦 Đã load lệnh: owner
+2026-06-30T10:36:24: 📦 Đã load lệnh: ping
+2026-06-30T10:36:24: 📦 Đã load lệnh: reload
+2026-06-30T10:36:24: 📦 Đã load lệnh: stats
+2026-06-30T10:36:24: 📦 Đã load lệnh: uptime
+2026-06-30T10:36:24: 📦 Đã load lệnh: spam
+2026-06-30T10:36:25: 📦 Đã load lệnh: live
+2026-06-30T10:36:25: 📦 Đã load lệnh: del
+2026-06-30T10:36:25: 📦 Đã load lệnh: groupid
+2026-06-30T10:36:25: 📦 Đã load lệnh: groupinfo
+2026-06-30T10:36:25: 📦 Đã load lệnh: id
+2026-06-30T10:36:25: 📦 Đã load lệnh: join
+2026-06-30T10:36:25: 📦 Đã load lệnh: lock
+2026-06-30T10:36:25: 📦 Đã load lệnh: msg
+2026-06-30T10:36:25: 📦 Đã load lệnh: prefix
+2026-06-30T10:36:25: 📦 Đã load lệnh: schedule
+2026-06-30T10:36:25: 📦 Đã load lệnh: unlock
+2026-06-30T10:36:25: 📦 Đã load lệnh: warn
+2026-06-30T10:36:25: 📦 Đã load lệnh: base64
+2026-06-30T10:36:25: 📦 Đã load lệnh: calc
+2026-06-30T10:36:25: 📦 Đã load lệnh: hash
+2026-06-30T10:36:25: 📦 Đã load lệnh: qr
+2026-06-30T10:36:25: 📦 Đã load lệnh: scan
+2026-06-30T10:36:25: 📦 Đã load lệnh: shorturl
+2026-06-30T10:36:25: 📦 Đã load lệnh: time
+2026-06-30T10:36:25: 📦 Đã load lệnh: translate
+2026-06-30T10:36:25: 📦 Đã load lệnh: weather
+2026-06-30T10:36:25: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T10:36:25: 
+2026-06-30T10:36:25: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T10:36:25:    Gõ "exit" để dừng bot.
+2026-06-30T10:36:25: 
+2026-06-30T10:36:25: 📊 Dashboard đang chạy tại: http://localhost:3939
+2026-06-30T10:50:40: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T10:50:40:   "error": {
+2026-06-30T10:50:40:     "code": 401,
+2026-06-30T10:50:40:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T10:50:40:     "status": "UNAUTHENTICATED",
+2026-06-30T10:50:40:     "details": [
+2026-06-30T10:50:40:       {
+2026-06-30T10:50:40:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T10:50:40:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T10:50:40:         "metadata": {
+2026-06-30T10:50:40:           "service": "generativelanguage.googleapis.com",
+2026-06-30T10:50:40:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+2026-06-30T10:50:40:         }
+2026-06-30T10:50:40:       }
+2026-06-30T10:50:40:     ]
+2026-06-30T10:50:40:   }
+2026-06-30T10:50:40: }
+2026-06-30T10:50:40: 
+2026-06-30T10:50:40:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T10:50:40:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T10:50:40:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T10:50:40:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:18:48: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T11:33:34: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:33:34:   "error": {
+2026-06-30T11:33:34:     "code": 401,
+2026-06-30T11:33:34:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:33:34:     "status": "UNAUTHENTICATED",
+2026-06-30T11:33:34:     "details": [
+2026-06-30T11:33:34:       {
+2026-06-30T11:33:34:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:33:34:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:33:34:         "metadata": {
+2026-06-30T11:33:34:           "service": "generativelanguage.googleapis.com",
+2026-06-30T11:33:34:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+2026-06-30T11:33:34:         }
+2026-06-30T11:33:34:       }
+2026-06-30T11:33:34:     ]
+2026-06-30T11:33:34:   }
+2026-06-30T11:33:34: }
+2026-06-30T11:33:34: 
+2026-06-30T11:33:34:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:33:34:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:33:34:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:33:34:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:33:57: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:33:57:   "error": {
+2026-06-30T11:33:57:     "code": 401,
+2026-06-30T11:33:57:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:33:57:     "status": "UNAUTHENTICATED",
+2026-06-30T11:33:57:     "details": [
+2026-06-30T11:33:57:       {
+2026-06-30T11:33:57:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:33:57:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:33:57:         "metadata": {
+2026-06-30T11:33:57:           "service": "generativelanguage.googleapis.com",
+2026-06-30T11:33:57:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+2026-06-30T11:33:57:         }
+2026-06-30T11:33:57:       }
+2026-06-30T11:33:57:     ]
+2026-06-30T11:33:57:   }
+2026-06-30T11:33:57: }
+2026-06-30T11:33:57: 
+2026-06-30T11:33:57:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:33:57:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:33:57:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:33:57:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:04: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:04:   "error": {
+2026-06-30T11:34:04:     "code": 401,
+2026-06-30T11:34:04:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:04:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:04:     "details": [
+2026-06-30T11:34:04:       {
+2026-06-30T11:34:04:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:04:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:04:         "metadata": {
+2026-06-30T11:34:04:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:34:04:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:34:04:         }
+2026-06-30T11:34:04:       }
+2026-06-30T11:34:04:     ]
+2026-06-30T11:34:04:   }
+2026-06-30T11:34:04: }
+2026-06-30T11:34:04: 
+2026-06-30T11:34:04:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:04:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:04:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:04:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:13: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:13:   "error": {
+2026-06-30T11:34:13:     "code": 401,
+2026-06-30T11:34:13:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:13:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:13:     "details": [
+2026-06-30T11:34:13:       {
+2026-06-30T11:34:13:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:13:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:13:         "metadata": {
+2026-06-30T11:34:13:           "service": "generativelanguage.googleapis.com",
+2026-06-30T11:34:13:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+2026-06-30T11:34:13:         }
+2026-06-30T11:34:13:       }
+2026-06-30T11:34:13:     ]
+2026-06-30T11:34:13:   }
+2026-06-30T11:34:13: }
+2026-06-30T11:34:13: 
+2026-06-30T11:34:13:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:13:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:13:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:13:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:24: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:24:   "error": {
+2026-06-30T11:34:24:     "code": 401,
+2026-06-30T11:34:24:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:24:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:24:     "details": [
+2026-06-30T11:34:24:       {
+2026-06-30T11:34:24:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:24:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:24:         "metadata": {
+2026-06-30T11:34:24:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:34:24:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:34:24:         }
+2026-06-30T11:34:24:       }
+2026-06-30T11:34:24:     ]
+2026-06-30T11:34:24:   }
+2026-06-30T11:34:24: }
+2026-06-30T11:34:24: 
+2026-06-30T11:34:24:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:24:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:24:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:24:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:34: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:34:   "error": {
+2026-06-30T11:34:34:     "code": 401,
+2026-06-30T11:34:34:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:34:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:34:     "details": [
+2026-06-30T11:34:34:       {
+2026-06-30T11:34:34:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:34:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:34:         "metadata": {
+2026-06-30T11:34:34:           "service": "generativelanguage.googleapis.com",
+2026-06-30T11:34:34:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+2026-06-30T11:34:34:         }
+2026-06-30T11:34:34:       }
+2026-06-30T11:34:34:     ]
+2026-06-30T11:34:34:   }
+2026-06-30T11:34:34: }
+2026-06-30T11:34:34: 
+2026-06-30T11:34:34:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:34:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:34:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:34:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:34: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:34:   "error": {
+2026-06-30T11:34:34:     "code": 401,
+2026-06-30T11:34:34:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:34:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:34:     "details": [
+2026-06-30T11:34:34:       {
+2026-06-30T11:34:34:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:34:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:34:         "metadata": {
+2026-06-30T11:34:34:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:34:34:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:34:34:         }
+2026-06-30T11:34:34:       }
+2026-06-30T11:34:34:     ]
+2026-06-30T11:34:34:   }
+2026-06-30T11:34:34: }
+2026-06-30T11:34:34: 
+2026-06-30T11:34:34:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:34:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:34:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:34:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:41: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:41:   "error": {
+2026-06-30T11:34:41:     "code": 401,
+2026-06-30T11:34:41:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:41:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:41:     "details": [
+2026-06-30T11:34:41:       {
+2026-06-30T11:34:41:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:41:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:41:         "metadata": {
+2026-06-30T11:34:41:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:34:41:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:34:41:         }
+2026-06-30T11:34:41:       }
+2026-06-30T11:34:41:     ]
+2026-06-30T11:34:41:   }
+2026-06-30T11:34:41: }
+2026-06-30T11:34:41: 
+2026-06-30T11:34:41:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:41:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:41:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:41:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:34:41: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:34:41:   "error": {
+2026-06-30T11:34:41:     "code": 401,
+2026-06-30T11:34:41:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:34:41:     "status": "UNAUTHENTICATED",
+2026-06-30T11:34:41:     "details": [
+2026-06-30T11:34:41:       {
+2026-06-30T11:34:41:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:34:41:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:34:41:         "metadata": {
+2026-06-30T11:34:41:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:34:41:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:34:41:         }
+2026-06-30T11:34:41:       }
+2026-06-30T11:34:41:     ]
+2026-06-30T11:34:41:   }
+2026-06-30T11:34:41: }
+2026-06-30T11:34:41: 
+2026-06-30T11:34:41:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:34:41:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:34:41:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:34:41:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:35:26: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:35:26:   "error": {
+2026-06-30T11:35:26:     "code": 401,
+2026-06-30T11:35:26:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:35:26:     "status": "UNAUTHENTICATED",
+2026-06-30T11:35:26:     "details": [
+2026-06-30T11:35:26:       {
+2026-06-30T11:35:26:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:35:26:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:35:26:         "metadata": {
+2026-06-30T11:35:26:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:35:26:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:35:26:         }
+2026-06-30T11:35:26:       }
+2026-06-30T11:35:26:     ]
+2026-06-30T11:35:26:   }
+2026-06-30T11:35:26: }
+2026-06-30T11:35:26: 
+2026-06-30T11:35:26:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:35:26:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:35:26:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:35:26:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:35:33: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:35:33:   "error": {
+2026-06-30T11:35:33:     "code": 401,
+2026-06-30T11:35:33:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:35:33:     "status": "UNAUTHENTICATED",
+2026-06-30T11:35:33:     "details": [
+2026-06-30T11:35:33:       {
+2026-06-30T11:35:33:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:35:33:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:35:33:         "metadata": {
+2026-06-30T11:35:33:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:35:33:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:35:33:         }
+2026-06-30T11:35:33:       }
+2026-06-30T11:35:33:     ]
+2026-06-30T11:35:33:   }
+2026-06-30T11:35:33: }
+2026-06-30T11:35:33: 
+2026-06-30T11:35:33:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:35:33:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:35:33:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:35:33:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:35:45: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:35:45:   "error": {
+2026-06-30T11:35:45:     "code": 401,
+2026-06-30T11:35:45:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:35:45:     "status": "UNAUTHENTICATED",
+2026-06-30T11:35:45:     "details": [
+2026-06-30T11:35:45:       {
+2026-06-30T11:35:45:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:35:45:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:35:45:         "metadata": {
+2026-06-30T11:35:45:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:35:45:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:35:45:         }
+2026-06-30T11:35:45:       }
+2026-06-30T11:35:45:     ]
+2026-06-30T11:35:45:   }
+2026-06-30T11:35:45: }
+2026-06-30T11:35:45: 
+2026-06-30T11:35:45:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:35:45:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:35:45:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:35:45:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T11:36:16: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T11:36:16:   "error": {
+2026-06-30T11:36:16:     "code": 401,
+2026-06-30T11:36:16:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T11:36:16:     "status": "UNAUTHENTICATED",
+2026-06-30T11:36:16:     "details": [
+2026-06-30T11:36:16:       {
+2026-06-30T11:36:16:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T11:36:16:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T11:36:16:         "metadata": {
+2026-06-30T11:36:16:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T11:36:16:           "service": "generativelanguage.googleapis.com"
+2026-06-30T11:36:16:         }
+2026-06-30T11:36:16:       }
+2026-06-30T11:36:16:     ]
+2026-06-30T11:36:16:   }
+2026-06-30T11:36:16: }
+2026-06-30T11:36:16: 
+2026-06-30T11:36:16:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T11:36:16:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T11:36:16:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T11:36:16:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T12:00:05: ⏰ Đã gửi lịch hẹn giờ tới nhóm 4153863046931988911 lúc 12:00
+2026-06-30T12:11:46: ◇ injected env (8) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+2026-06-30T12:11:47: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T12:11:47: ✅ LOGIN OK
+2026-06-30T12:11:47: 📦 Đã load lệnh: group
+2026-06-30T12:11:47: 📦 Đã load lệnh: info
+2026-06-30T12:11:47: 📦 Đã load lệnh: license
+2026-06-30T12:11:47: 📦 Đã load lệnh: manager
+2026-06-30T12:11:47: 📦 Đã load lệnh: managerlog
+2026-06-30T12:11:47: 📦 Đã load lệnh: owner
+2026-06-30T12:11:47: 📦 Đã load lệnh: ping
+2026-06-30T12:11:47: 📦 Đã load lệnh: reload
+2026-06-30T12:11:47: 📦 Đã load lệnh: stats
+2026-06-30T12:11:47: 📦 Đã load lệnh: uptime
+2026-06-30T12:11:47: 📦 Đã load lệnh: spam
+2026-06-30T12:11:47: 📦 Đã load lệnh: live
+2026-06-30T12:11:47: 📦 Đã load lệnh: del
+2026-06-30T12:11:47: 📦 Đã load lệnh: groupid
+2026-06-30T12:11:47: 📦 Đã load lệnh: groupinfo
+2026-06-30T12:11:47: 📦 Đã load lệnh: id
+2026-06-30T12:11:47: 📦 Đã load lệnh: join
+2026-06-30T12:11:47: 📦 Đã load lệnh: lock
+2026-06-30T12:11:47: 📦 Đã load lệnh: msg
+2026-06-30T12:11:47: 📦 Đã load lệnh: prefix
+2026-06-30T12:11:47: 📦 Đã load lệnh: schedule
+2026-06-30T12:11:47: 📦 Đã load lệnh: unlock
+2026-06-30T12:11:47: 📦 Đã load lệnh: warn
+2026-06-30T12:11:47: 📦 Đã load lệnh: base64
+2026-06-30T12:11:47: 📦 Đã load lệnh: calc
+2026-06-30T12:11:47: 📦 Đã load lệnh: hash
+2026-06-30T12:11:47: 📦 Đã load lệnh: qr
+2026-06-30T12:11:47: 📦 Đã load lệnh: scan
+2026-06-30T12:11:47: 📦 Đã load lệnh: shorturl
+2026-06-30T12:11:47: 📦 Đã load lệnh: time
+2026-06-30T12:11:47: 📦 Đã load lệnh: translate
+2026-06-30T12:11:47: 📦 Đã load lệnh: weather
+2026-06-30T12:11:47: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T12:11:47: 
+2026-06-30T12:11:47: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T12:11:47:    Gõ "exit" để dừng bot.
+2026-06-30T12:11:47: 
+2026-06-30T12:11:47: 📊 Dashboard đang chạy tại: http://localhost:3939

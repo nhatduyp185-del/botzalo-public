@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mqzzd665980d",
+    "groupId": "4153863046931988911",
+    "time": "08:00",
+    "content": "Bắt đầu thu gmail nha",
+    "tagAll": true,
+    "lastSentDate": null
+  },
+  {
+    "id": "mqzzdgmztz7m",
+    "groupId": "4153863046931988911",
+    "time": "12:00",
+    "content": "Tranh thủ tạo gmail đi",
+    "tagAll": true,
+    "lastSentDate": "2026-06-30"
+  },
+  {
+    "id": "mqzzdnhv3qr1",
+    "groupId": "4153863046931988911",
+    "time": "21:00",
+    "content": "Bắt đầu gom nha",
+    "tagAll": true,
+    "lastSentDate": null
+  },
+  {
+    "id": "mqzzdtu1lga5",
+    "groupId": "4153863046931988911",
+    "time": "22:00",
+    "content": "Ngừng thu",
+    "tagAll": true,
+    "lastSentDate": null
+  }
+]

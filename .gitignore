@@ -1,0 +1,6 @@
+node_modules/
+cookie.json
+**/cookie.json
+.env
+.env.*
+!.env.example

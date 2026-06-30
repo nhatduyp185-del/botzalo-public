@@ -1,0 +1,282 @@
+2026-06-29T16:55:03: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-29T16:55:04: [34mINFO[0m Logged in as 623184106321735855
+2026-06-29T16:55:04: ✅ LOGIN OK
+2026-06-29T16:55:04: 📦 Đã load lệnh: ai
+2026-06-29T16:55:04: 📦 Đã load lệnh: group
+2026-06-29T16:55:04: 📦 Đã load lệnh: info
+2026-06-29T16:55:04: 📦 Đã load lệnh: manager
+2026-06-29T16:55:04: 📦 Đã load lệnh: owner
+2026-06-29T16:55:04: 📦 Đã load lệnh: ping
+2026-06-29T16:55:04: 📦 Đã load lệnh: reload
+2026-06-29T16:55:04: 📦 Đã load lệnh: stats
+2026-06-29T16:55:04: 📦 Đã load lệnh: uptime
+2026-06-29T16:55:04: 📦 Đã load lệnh: spam
+2026-06-29T16:55:04: 📦 Đã load lệnh: live
+2026-06-29T16:55:04: 📦 Đã load lệnh: groupid
+2026-06-29T16:55:04: 📦 Đã load lệnh: groupinfo
+2026-06-29T16:55:04: 📦 Đã load lệnh: id
+2026-06-29T16:55:04: 📦 Đã load lệnh: join
+2026-06-29T16:55:04: 📦 Đã load lệnh: lock
+2026-06-29T16:55:04: 📦 Đã load lệnh: msg
+2026-06-29T16:55:04: 📦 Đã load lệnh: prefix
+2026-06-29T16:55:04: 📦 Đã load lệnh: unlock
+2026-06-29T16:55:04: 📦 Đã load lệnh: warn
+2026-06-29T16:55:04: 📦 Đã load lệnh: ai
+2026-06-29T16:55:04: 📦 Đã load lệnh: base64
+2026-06-29T16:55:04: 📦 Đã load lệnh: calc
+2026-06-29T16:55:04: 📦 Đã load lệnh: hash
+2026-06-29T16:55:04: 📦 Đã load lệnh: qr
+2026-06-29T16:55:04: 📦 Đã load lệnh: scan
+2026-06-29T16:55:04: 📦 Đã load lệnh: shorturl
+2026-06-29T16:55:04: 📦 Đã load lệnh: time
+2026-06-29T16:55:04: 📦 Đã load lệnh: translate
+2026-06-29T16:55:04: 📦 Đã load lệnh: weather
+2026-06-29T16:55:04: 
+2026-06-29T16:55:04: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-29T16:55:04:    Gõ "exit" để dừng bot.
+2026-06-29T16:55:04: 
+2026-06-29T21:50:10: [31mERROR[0m
+2026-06-29T21:50:10: [31mERROR[0m Another connection is opened, closing this one
+2026-06-29T21:50:10: [31mERROR[0m
+2026-06-29T22:22:10: ◇ injected env (8) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+2026-06-29T22:22:10: [34mINFO[0m Logged in as 623184106321735855
+2026-06-29T22:22:10: ✅ LOGIN OK
+2026-06-29T22:22:10: 📦 Đã load lệnh: ai
+2026-06-29T22:22:10: 📦 Đã load lệnh: group
+2026-06-29T22:22:10: 📦 Đã load lệnh: info
+2026-06-29T22:22:10: 📦 Đã load lệnh: manager
+2026-06-29T22:22:10: 📦 Đã load lệnh: managerlog
+2026-06-29T22:22:10: 📦 Đã load lệnh: owner
+2026-06-29T22:22:10: 📦 Đã load lệnh: ping
+2026-06-29T22:22:10: 📦 Đã load lệnh: reload
+2026-06-29T22:22:10: 📦 Đã load lệnh: stats
+2026-06-29T22:22:10: 📦 Đã load lệnh: uptime
+2026-06-29T22:22:10: 📦 Đã load lệnh: spam
+2026-06-29T22:22:10: 📦 Đã load lệnh: live
+2026-06-29T22:22:10: 📦 Đã load lệnh: groupid
+2026-06-29T22:22:10: 📦 Đã load lệnh: groupinfo
+2026-06-29T22:22:10: 📦 Đã load lệnh: id
+2026-06-29T22:22:10: 📦 Đã load lệnh: join
+2026-06-29T22:22:10: 📦 Đã load lệnh: lock
+2026-06-29T22:22:10: 📦 Đã load lệnh: msg
+2026-06-29T22:22:10: 📦 Đã load lệnh: prefix
+2026-06-29T22:22:10: 📦 Đã load lệnh: unlock
+2026-06-29T22:22:10: 📦 Đã load lệnh: warn
+2026-06-29T22:22:10: 📦 Đã load lệnh: ai
+2026-06-29T22:22:10: 📦 Đã load lệnh: base64
+2026-06-29T22:22:10: 📦 Đã load lệnh: calc
+2026-06-29T22:22:10: 📦 Đã load lệnh: hash
+2026-06-29T22:22:10: 📦 Đã load lệnh: qr
+2026-06-29T22:22:10: 📦 Đã load lệnh: scan
+2026-06-29T22:22:10: 📦 Đã load lệnh: shorturl
+2026-06-29T22:22:10: 📦 Đã load lệnh: time
+2026-06-29T22:22:10: 📦 Đã load lệnh: translate
+2026-06-29T22:22:10: 📦 Đã load lệnh: weather
+2026-06-29T22:22:10: 
+2026-06-29T22:22:10: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-29T22:22:10:    Gõ "exit" để dừng bot.
+2026-06-29T22:22:10: 
+2026-06-29T22:45:09: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T07:57:49: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-30T07:57:50: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T07:57:50: ✅ LOGIN OK
+2026-06-30T07:57:50: 📦 Đã load lệnh: ai
+2026-06-30T07:57:50: 📦 Đã load lệnh: group
+2026-06-30T07:57:50: 📦 Đã load lệnh: info
+2026-06-30T07:57:50: 📦 Đã load lệnh: manager
+2026-06-30T07:57:50: 📦 Đã load lệnh: managerlog
+2026-06-30T07:57:50: 📦 Đã load lệnh: owner
+2026-06-30T07:57:50: 📦 Đã load lệnh: ping
+2026-06-30T07:57:50: 📦 Đã load lệnh: reload
+2026-06-30T07:57:50: 📦 Đã load lệnh: stats
+2026-06-30T07:57:50: 📦 Đã load lệnh: uptime
+2026-06-30T07:57:50: 📦 Đã load lệnh: spam
+2026-06-30T07:57:50: 📦 Đã load lệnh: live
+2026-06-30T07:57:50: 📦 Đã load lệnh: groupid
+2026-06-30T07:57:50: 📦 Đã load lệnh: groupinfo
+2026-06-30T07:57:50: 📦 Đã load lệnh: id
+2026-06-30T07:57:50: 📦 Đã load lệnh: join
+2026-06-30T07:57:50: 📦 Đã load lệnh: lock
+2026-06-30T07:57:50: 📦 Đã load lệnh: msg
+2026-06-30T07:57:50: 📦 Đã load lệnh: prefix
+2026-06-30T07:57:50: 📦 Đã load lệnh: unlock
+2026-06-30T07:57:50: 📦 Đã load lệnh: warn
+2026-06-30T07:57:50: 📦 Đã load lệnh: ai
+2026-06-30T07:57:50: 📦 Đã load lệnh: base64
+2026-06-30T07:57:50: 📦 Đã load lệnh: calc
+2026-06-30T07:57:50: 📦 Đã load lệnh: hash
+2026-06-30T07:57:50: 📦 Đã load lệnh: qr
+2026-06-30T07:57:50: 📦 Đã load lệnh: scan
+2026-06-30T07:57:50: 📦 Đã load lệnh: shorturl
+2026-06-30T07:57:50: 📦 Đã load lệnh: time
+2026-06-30T07:57:50: 📦 Đã load lệnh: translate
+2026-06-30T07:57:50: 📦 Đã load lệnh: weather
+2026-06-30T07:57:50: 
+2026-06-30T07:57:50: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T07:57:50:    Gõ "exit" để dừng bot.
+2026-06-30T07:57:50: 
+2026-06-30T08:38:41: ◇ injected env (8) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-30T08:38:41: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T08:38:41: ✅ LOGIN OK
+2026-06-30T08:38:41: 📦 Đã load lệnh: group
+2026-06-30T08:38:41: 📦 Đã load lệnh: info
+2026-06-30T08:38:41: 📦 Đã load lệnh: manager
+2026-06-30T08:38:41: 📦 Đã load lệnh: managerlog
+2026-06-30T08:38:41: 📦 Đã load lệnh: owner
+2026-06-30T08:38:41: 📦 Đã load lệnh: ping
+2026-06-30T08:38:41: 📦 Đã load lệnh: reload
+2026-06-30T08:38:41: 📦 Đã load lệnh: stats
+2026-06-30T08:38:41: 📦 Đã load lệnh: uptime
+2026-06-30T08:38:41: 📦 Đã load lệnh: spam
+2026-06-30T08:38:42: 📦 Đã load lệnh: live
+2026-06-30T08:38:42: 📦 Đã load lệnh: groupid
+2026-06-30T08:38:42: 📦 Đã load lệnh: groupinfo
+2026-06-30T08:38:42: 📦 Đã load lệnh: id
+2026-06-30T08:38:42: 📦 Đã load lệnh: join
+2026-06-30T08:38:42: 📦 Đã load lệnh: lock
+2026-06-30T08:38:42: 📦 Đã load lệnh: msg
+2026-06-30T08:38:42: 📦 Đã load lệnh: prefix
+2026-06-30T08:38:42: 📦 Đã load lệnh: schedule
+2026-06-30T08:38:42: 📦 Đã load lệnh: unlock
+2026-06-30T08:38:42: 📦 Đã load lệnh: warn
+2026-06-30T08:38:42: 📦 Đã load lệnh: base64
+2026-06-30T08:38:42: 📦 Đã load lệnh: calc
+2026-06-30T08:38:42: 📦 Đã load lệnh: hash
+2026-06-30T08:38:42: 📦 Đã load lệnh: qr
+2026-06-30T08:38:42: 📦 Đã load lệnh: scan
+2026-06-30T08:38:42: 📦 Đã load lệnh: shorturl
+2026-06-30T08:38:42: 📦 Đã load lệnh: time
+2026-06-30T08:38:42: 📦 Đã load lệnh: translate
+2026-06-30T08:38:42: 📦 Đã load lệnh: weather
+2026-06-30T08:38:42: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T08:38:42: 
+2026-06-30T08:38:42: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T08:38:42:    Gõ "exit" để dừng bot.
+2026-06-30T08:38:42: 
+2026-06-30T08:41:08: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T08:48:00: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T08:55:09: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T09:12:47: ◇ injected env (8) from .env // tip: ⌘ override existing { override: true }
+2026-06-30T09:12:48: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T09:12:48: ✅ LOGIN OK
+2026-06-30T09:12:48: 📦 Đã load lệnh: group
+2026-06-30T09:12:48: 📦 Đã load lệnh: info
+2026-06-30T09:12:48: 📦 Đã load lệnh: manager
+2026-06-30T09:12:48: 📦 Đã load lệnh: managerlog
+2026-06-30T09:12:48: 📦 Đã load lệnh: owner
+2026-06-30T09:12:48: 📦 Đã load lệnh: ping
+2026-06-30T09:12:48: 📦 Đã load lệnh: reload
+2026-06-30T09:12:48: 📦 Đã load lệnh: stats
+2026-06-30T09:12:48: 📦 Đã load lệnh: uptime
+2026-06-30T09:12:48: 📦 Đã load lệnh: spam
+2026-06-30T09:12:48: 📦 Đã load lệnh: live
+2026-06-30T09:12:48: 📦 Đã load lệnh: del
+2026-06-30T09:12:48: 📦 Đã load lệnh: groupid
+2026-06-30T09:12:48: 📦 Đã load lệnh: groupinfo
+2026-06-30T09:12:48: 📦 Đã load lệnh: id
+2026-06-30T09:12:48: 📦 Đã load lệnh: join
+2026-06-30T09:12:48: 📦 Đã load lệnh: lock
+2026-06-30T09:12:48: 📦 Đã load lệnh: msg
+2026-06-30T09:12:48: 📦 Đã load lệnh: prefix
+2026-06-30T09:12:48: 📦 Đã load lệnh: schedule
+2026-06-30T09:12:48: 📦 Đã load lệnh: unlock
+2026-06-30T09:12:48: 📦 Đã load lệnh: warn
+2026-06-30T09:12:48: 📦 Đã load lệnh: base64
+2026-06-30T09:12:48: 📦 Đã load lệnh: calc
+2026-06-30T09:12:48: 📦 Đã load lệnh: hash
+2026-06-30T09:12:48: 📦 Đã load lệnh: qr
+2026-06-30T09:12:48: 📦 Đã load lệnh: scan
+2026-06-30T09:12:48: 📦 Đã load lệnh: shorturl
+2026-06-30T09:12:48: 📦 Đã load lệnh: time
+2026-06-30T09:12:48: 📦 Đã load lệnh: translate
+2026-06-30T09:12:48: 📦 Đã load lệnh: weather
+2026-06-30T09:12:48: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T09:12:48: 
+2026-06-30T09:12:48: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T09:12:48:    Gõ "exit" để dừng bot.
+2026-06-30T09:12:48: 
+2026-06-30T09:34:24: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T10:36:24: ◇ injected env (8) from .env // tip: ⌘ override existing { override: true }
+2026-06-30T10:36:24: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T10:36:24: ✅ LOGIN OK
+2026-06-30T10:36:24: 📦 Đã load lệnh: group
+2026-06-30T10:36:24: 📦 Đã load lệnh: info
+2026-06-30T10:36:24: 📦 Đã load lệnh: license
+2026-06-30T10:36:24: 📦 Đã load lệnh: manager
+2026-06-30T10:36:24: 📦 Đã load lệnh: managerlog
+2026-06-30T10:36:24: 📦 Đã load lệnh: owner
+2026-06-30T10:36:24: 📦 Đã load lệnh: ping
+2026-06-30T10:36:24: 📦 Đã load lệnh: reload
+2026-06-30T10:36:24: 📦 Đã load lệnh: stats
+2026-06-30T10:36:24: 📦 Đã load lệnh: uptime
+2026-06-30T10:36:24: 📦 Đã load lệnh: spam
+2026-06-30T10:36:25: 📦 Đã load lệnh: live
+2026-06-30T10:36:25: 📦 Đã load lệnh: del
+2026-06-30T10:36:25: 📦 Đã load lệnh: groupid
+2026-06-30T10:36:25: 📦 Đã load lệnh: groupinfo
+2026-06-30T10:36:25: 📦 Đã load lệnh: id
+2026-06-30T10:36:25: 📦 Đã load lệnh: join
+2026-06-30T10:36:25: 📦 Đã load lệnh: lock
+2026-06-30T10:36:25: 📦 Đã load lệnh: msg
+2026-06-30T10:36:25: 📦 Đã load lệnh: prefix
+2026-06-30T10:36:25: 📦 Đã load lệnh: schedule
+2026-06-30T10:36:25: 📦 Đã load lệnh: unlock
+2026-06-30T10:36:25: 📦 Đã load lệnh: warn
+2026-06-30T10:36:25: 📦 Đã load lệnh: base64
+2026-06-30T10:36:25: 📦 Đã load lệnh: calc
+2026-06-30T10:36:25: 📦 Đã load lệnh: hash
+2026-06-30T10:36:25: 📦 Đã load lệnh: qr
+2026-06-30T10:36:25: 📦 Đã load lệnh: scan
+2026-06-30T10:36:25: 📦 Đã load lệnh: shorturl
+2026-06-30T10:36:25: 📦 Đã load lệnh: time
+2026-06-30T10:36:25: 📦 Đã load lệnh: translate
+2026-06-30T10:36:25: 📦 Đã load lệnh: weather
+2026-06-30T10:36:25: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T10:36:25: 
+2026-06-30T10:36:25: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T10:36:25:    Gõ "exit" để dừng bot.
+2026-06-30T10:36:25: 
+2026-06-30T10:36:25: 📊 Dashboard đang chạy tại: http://localhost:3939
+2026-06-30T11:18:48: ✅ Đã nhận diện nhóm mới: Nhóm-8911
+2026-06-30T12:00:05: ⏰ Đã gửi lịch hẹn giờ tới nhóm 4153863046931988911 lúc 12:00
+2026-06-30T12:11:46: ◇ injected env (8) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+2026-06-30T12:11:47: [34mINFO[0m Logged in as 623184106321735855
+2026-06-30T12:11:47: ✅ LOGIN OK
+2026-06-30T12:11:47: 📦 Đã load lệnh: group
+2026-06-30T12:11:47: 📦 Đã load lệnh: info
+2026-06-30T12:11:47: 📦 Đã load lệnh: license
+2026-06-30T12:11:47: 📦 Đã load lệnh: manager
+2026-06-30T12:11:47: 📦 Đã load lệnh: managerlog
+2026-06-30T12:11:47: 📦 Đã load lệnh: owner
+2026-06-30T12:11:47: 📦 Đã load lệnh: ping
+2026-06-30T12:11:47: 📦 Đã load lệnh: reload
+2026-06-30T12:11:47: 📦 Đã load lệnh: stats
+2026-06-30T12:11:47: 📦 Đã load lệnh: uptime
+2026-06-30T12:11:47: 📦 Đã load lệnh: spam
+2026-06-30T12:11:47: 📦 Đã load lệnh: live
+2026-06-30T12:11:47: 📦 Đã load lệnh: del
+2026-06-30T12:11:47: 📦 Đã load lệnh: groupid
+2026-06-30T12:11:47: 📦 Đã load lệnh: groupinfo
+2026-06-30T12:11:47: 📦 Đã load lệnh: id
+2026-06-30T12:11:47: 📦 Đã load lệnh: join
+2026-06-30T12:11:47: 📦 Đã load lệnh: lock
+2026-06-30T12:11:47: 📦 Đã load lệnh: msg
+2026-06-30T12:11:47: 📦 Đã load lệnh: prefix
+2026-06-30T12:11:47: 📦 Đã load lệnh: schedule
+2026-06-30T12:11:47: 📦 Đã load lệnh: unlock
+2026-06-30T12:11:47: 📦 Đã load lệnh: warn
+2026-06-30T12:11:47: 📦 Đã load lệnh: base64
+2026-06-30T12:11:47: 📦 Đã load lệnh: calc
+2026-06-30T12:11:47: 📦 Đã load lệnh: hash
+2026-06-30T12:11:47: 📦 Đã load lệnh: qr
+2026-06-30T12:11:47: 📦 Đã load lệnh: scan
+2026-06-30T12:11:47: 📦 Đã load lệnh: shorturl
+2026-06-30T12:11:47: 📦 Đã load lệnh: time
+2026-06-30T12:11:47: 📦 Đã load lệnh: translate
+2026-06-30T12:11:47: 📦 Đã load lệnh: weather
+2026-06-30T12:11:47: ⏰ Scheduler hẹn giờ nhắn tin đã khởi động.
+2026-06-30T12:11:47: 
+2026-06-30T12:11:47: 💻 Terminal điều khiển bot đã sẵn sàng. Gõ lệnh trực tiếp (không cần / hoặc !), ví dụ: ping
+2026-06-30T12:11:47:    Gõ "exit" để dừng bot.
+2026-06-30T12:11:47: 
+2026-06-30T12:11:47: 📊 Dashboard đang chạy tại: http://localhost:3939

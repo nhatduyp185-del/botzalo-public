@@ -1,0 +1,33 @@
+{
+  "keys": {
+    "6D85-2AFF-74AD-E753": {
+      "tier": "pro",
+      "days": 30,
+      "used": false,
+      "createdAt": 1782786847894
+    },
+    "A878-D3FE-E318-216D": {
+      "tier": "pro",
+      "days": 30,
+      "used": true,
+      "createdAt": 1782787468382,
+      "usedByGroup": "8739583427998444867",
+      "usedAt": 1782787508996
+    },
+    "7B7E-55B9-6679-4A94": {
+      "tier": "pro",
+      "days": 10000,
+      "used": true,
+      "createdAt": 1782787529806,
+      "usedByGroup": "8739583427998444867",
+      "usedAt": 1782787548839
+    },
+    "94A3-403A-E35B-00E8": {
+      "tier": "vippro",
+      "days": 1000,
+      "used": false,
+      "createdAt": 1782787769114
+    }
+  },
+  "activations": {}
+}

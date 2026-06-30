@@ -1,0 +1,78 @@
+{
+  "6137610487554811175": {
+    "filterEnabled": false,
+    "filterLink": true,
+    "badWords": [
+      "dm",
+      "vcl",
+      "đm",
+      "clm",
+      "đcm",
+      "cmm"
+    ],
+    "filterMode": "keyword",
+    "antiLinkEnabled": false,
+    "linkWhitelist": []
+  },
+  "8739583427998444867": {
+    "filterEnabled": true,
+    "filterLink": true,
+    "badWords": [
+      "dm",
+      "vcl",
+      "đm",
+      "clm",
+      "đcm",
+      "cmm",
+      "cha m",
+      "ai hỏi",
+      "đéo mẹ"
+    ],
+    "filterMode": "ai",
+    "antiLinkEnabled": false,
+    "linkWhitelist": [],
+    "antiStickerEnabled": true,
+    "antiImageEnabled": true
+  },
+  "709725617983163859": {
+    "filterEnabled": false,
+    "filterLink": true,
+    "badWords": [
+      "dm",
+      "vcl",
+      "đm",
+      "clm",
+      "đcm",
+      "cmm"
+    ]
+  },
+  "4153863046931988911": {
+    "filterEnabled": false,
+    "filterLink": true,
+    "badWords": [
+      "dm",
+      "vcl",
+      "đm",
+      "clm",
+      "đcm",
+      "cmm"
+    ],
+    "filterMode": "keyword",
+    "antiLinkEnabled": false,
+    "linkWhitelist": [],
+    "antiStickerEnabled": false,
+    "antiImageEnabled": false
+  },
+  "5660243167655992967": {
+    "filterEnabled": false,
+    "filterLink": true,
+    "badWords": [
+      "dm",
+      "vcl",
+      "đm",
+      "clm",
+      "đcm",
+      "cmm"
+    ]
+  }
+}

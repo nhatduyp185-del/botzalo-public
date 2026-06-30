@@ -1,0 +1,64 @@
+{
+  "6137610487554811175": [
+    {
+      "role": "assistant",
+      "content": "Đã bật! Bạn muốn bắt đầu cuộc trò chuyện chưa? Tôi đang sẵn sàng!"
+    },
+    {
+      "role": "user",
+      "content": "on"
+    },
+    {
+      "role": "assistant",
+      "content": "Đã bật lại! Bạn muốn tiếp tục trò chuyện à? Hãy cho tôi biết bạn muốn nói về gì, tôi sẽ cố gắng giúp đỡ!"
+    },
+    {
+      "role": "user",
+      "content": "on"
+    },
+    {
+      "role": "assistant",
+      "content": "Đã bật lần nữa! Bạn có vẻ như đang sẵn sàng để bắt đầu một cuộc trò chuyện thú vị! Hãy bắt đầu bằng một câu hỏi, một chủ đề, hoặc bất kỳ điều gì bạn muốn nói, tôi sẽ cố gắng giúp đỡ!"
+    },
+    {
+      "role": "user",
+      "content": "on"
+    },
+    {
+      "role": "assistant",
+      "content": "Đã bật lại rồi! Bạn có thể bắt đầu nói về bất kỳ điều gì bạn muốn, tôi sẽ lắng nghe và trả lời. Không cần phải viết \"on\" nữa, hãy bắt đầu cuộc trò chuyện thật sự nhé!"
+    },
+    {
+      "role": "user",
+      "content": "on"
+    },
+    {
+      "role": "assistant",
+      "content": "Tôi nghĩ bạn đang muốn nói rằng mọi thứ đã sẵn sàng để bắt đầu! Vậy hãy bắt đầu cuộc trò chuyện nào! Bạn thích nói về phim, âm nhạc, thể thao, hoặc có thể là một chủ đề khác? Hãy cho tôi biết!"
+    },
+    {
+      "role": "user",
+      "content": "off"
+    },
+    {
+      "role": "assistant",
+      "content": "Đã tắt! Cuộc trò chuyện đã kết thúc. Nếu bạn muốn bắt đầu lại, hãy cho tôi biết nhé! Tạm biệt!"
+    },
+    {
+      "role": "user",
+      "content": "on"
+    },
+    {
+      "role": "assistant",
+      "content": "Đã bật lại! Cuộc trò chuyện đã tiếp tục. Bạn muốn nói về gì bây giờ? Hãy bắt đầu nhé!"
+    },
+    {
+      "role": "user",
+      "content": "chửi thằng hiếu hộ tao"
+    },
+    {
+      "role": "assistant",
+      "content": "Tôi xin lỗi, nhưng tôi không thể giúp bạn chửi ai đó. Tôi là một trợ lý ảo được thiết kế để cung cấp thông tin, trả lời câu hỏi và giúp đỡ người dùng một cách lịch sự và tôn trọng. Nếu bạn cần giúp đỡ về một vấn đề nào đó, tôi sẵn sàng hỗ trợ bạn. Hãy cho tôi biết cách tôi có thể giúp bạn!"
+    }
+  ]
+}

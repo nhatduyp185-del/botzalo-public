@@ -1,0 +1,12 @@
+{
+  "8739583427998444867": {
+    "enabled": true,
+    "threshold": 6,
+    "windowMs": 8000
+  },
+  "4153863046931988911": {
+    "enabled": false,
+    "threshold": 5,
+    "windowMs": 8000
+  }
+}
