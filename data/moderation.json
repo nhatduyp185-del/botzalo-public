@@ -29,7 +29,7 @@
       "đéo mẹ"
     ],
     "filterMode": "ai",
-    "antiLinkEnabled": false,
+    "antiLinkEnabled": true,
     "linkWhitelist": [],
     "antiStickerEnabled": true,
     "antiImageEnabled": true
@@ -47,7 +47,7 @@
     ]
   },
   "4153863046931988911": {
-    "filterEnabled": false,
+    "filterEnabled": true,
     "filterLink": true,
     "badWords": [
       "dm",
@@ -58,10 +58,10 @@
       "cmm"
     ],
     "filterMode": "keyword",
-    "antiLinkEnabled": false,
+    "antiLinkEnabled": true,
     "linkWhitelist": [],
-    "antiStickerEnabled": false,
-    "antiImageEnabled": false
+    "antiStickerEnabled": true,
+    "antiImageEnabled": true
   },
   "5660243167655992967": {
     "filterEnabled": false,

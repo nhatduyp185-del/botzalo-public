@@ -27,7 +27,42 @@
       "days": 1000,
       "used": false,
       "createdAt": 1782787769114
+    },
+    "13F7-FE70-85A9-B67A": {
+      "tier": "pro",
+      "days": 10000,
+      "used": true,
+      "createdAt": 1782800789383,
+      "usedByGroup": "8739583427998444867",
+      "usedAt": 1782800799702
+    },
+    "A68F-14E1-6A33-60E4": {
+      "tier": "pro",
+      "days": 10000,
+      "used": true,
+      "createdAt": 1782805318055,
+      "usedByGroup": "4153863046931988911",
+      "usedAt": 1782805381642
+    },
+    "F76A-3FC7-0A02-CA2C": {
+      "tier": "VIP",
+      "days": 365,
+      "used": true,
+      "createdAt": 1782824280447,
+      "usedByGroup": "8739583427998444867",
+      "usedAt": 1782824294500
     }
   },
-  "activations": {}
+  "activations": {
+    "4153863046931988911": {
+      "tier": "pro",
+      "expiresAt": 2646805381642,
+      "key": "A68F-14E1-6A33-60E4"
+    },
+    "8739583427998444867": {
+      "tier": "VIP",
+      "expiresAt": 1814360294500,
+      "key": "F76A-3FC7-0A02-CA2C"
+    }
+  }
 }

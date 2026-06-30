@@ -321,3 +321,91 @@
 2026-06-30T11:36:16:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
 2026-06-30T11:36:16:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
 2026-06-30T11:36:16:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T16:57:30: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T16:57:30:   "error": {
+2026-06-30T16:57:30:     "code": 401,
+2026-06-30T16:57:30:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T16:57:30:     "status": "UNAUTHENTICATED",
+2026-06-30T16:57:30:     "details": [
+2026-06-30T16:57:30:       {
+2026-06-30T16:57:30:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T16:57:30:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T16:57:30:         "metadata": {
+2026-06-30T16:57:30:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T16:57:30:           "service": "generativelanguage.googleapis.com"
+2026-06-30T16:57:30:         }
+2026-06-30T16:57:30:       }
+2026-06-30T16:57:30:     ]
+2026-06-30T16:57:30:   }
+2026-06-30T16:57:30: }
+2026-06-30T16:57:30: 
+2026-06-30T16:57:30:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T16:57:30:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T16:57:30:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T16:57:30:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T16:57:39: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T16:57:39:   "error": {
+2026-06-30T16:57:39:     "code": 401,
+2026-06-30T16:57:39:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T16:57:39:     "status": "UNAUTHENTICATED",
+2026-06-30T16:57:39:     "details": [
+2026-06-30T16:57:39:       {
+2026-06-30T16:57:39:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T16:57:39:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T16:57:39:         "metadata": {
+2026-06-30T16:57:39:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T16:57:39:           "service": "generativelanguage.googleapis.com"
+2026-06-30T16:57:39:         }
+2026-06-30T16:57:39:       }
+2026-06-30T16:57:39:     ]
+2026-06-30T16:57:39:   }
+2026-06-30T16:57:39: }
+2026-06-30T16:57:39: 
+2026-06-30T16:57:39:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T16:57:39:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T16:57:39:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T16:57:39:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T18:59:05: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T18:59:05:   "error": {
+2026-06-30T18:59:05:     "code": 401,
+2026-06-30T18:59:05:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T18:59:05:     "status": "UNAUTHENTICATED",
+2026-06-30T18:59:05:     "details": [
+2026-06-30T18:59:05:       {
+2026-06-30T18:59:05:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T18:59:05:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T18:59:05:         "metadata": {
+2026-06-30T18:59:05:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T18:59:05:           "service": "generativelanguage.googleapis.com"
+2026-06-30T18:59:05:         }
+2026-06-30T18:59:05:       }
+2026-06-30T18:59:05:     ]
+2026-06-30T18:59:05:   }
+2026-06-30T18:59:05: }
+2026-06-30T18:59:05: 
+2026-06-30T18:59:05:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T18:59:05:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T18:59:05:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T18:59:05:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)
+2026-06-30T18:59:08: ❌ Lỗi khi gọi AI kiểm duyệt: Error: Gemini API lỗi 401: {
+2026-06-30T18:59:08:   "error": {
+2026-06-30T18:59:08:     "code": 401,
+2026-06-30T18:59:08:     "message": "Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+2026-06-30T18:59:08:     "status": "UNAUTHENTICATED",
+2026-06-30T18:59:08:     "details": [
+2026-06-30T18:59:08:       {
+2026-06-30T18:59:08:         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+2026-06-30T18:59:08:         "reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED",
+2026-06-30T18:59:08:         "metadata": {
+2026-06-30T18:59:08:           "method": "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent",
+2026-06-30T18:59:08:           "service": "generativelanguage.googleapis.com"
+2026-06-30T18:59:08:         }
+2026-06-30T18:59:08:       }
+2026-06-30T18:59:08:     ]
+2026-06-30T18:59:08:   }
+2026-06-30T18:59:08: }
+2026-06-30T18:59:08: 
+2026-06-30T18:59:08:     at callGemini (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:93:11)
+2026-06-30T18:59:08:     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-30T18:59:08:     at async checkViolationAI (file:///D:/botzalo/zalo_bot_framework/utils/aiModeration.js:122:32)
+2026-06-30T18:59:08:     at async Listener.<anonymous> (file:///D:/botzalo/zalo_bot_framework/index.js:246:26)

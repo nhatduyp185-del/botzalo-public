@@ -3,5 +3,10 @@
     "enabled": true,
     "threshold": 3,
     "windowMs": 30000
+  },
+  "4153863046931988911": {
+    "enabled": true,
+    "threshold": 3,
+    "windowMs": 30000
   }
 }
